@@ -1,5 +1,0 @@
-Ainda falta: 
-
-ajustar os dados referentes aos animes => com base no arquivo json que será utilizado para alimentar o banco
-
-e ajustar a conexão com o banco de dados -> nesta parte cada pessoa irá conseguir conecatar seu banco dedados na aplicação 

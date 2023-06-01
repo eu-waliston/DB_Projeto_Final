@@ -8,13 +8,30 @@ module.exports = DB.define("anime", {
         autoIncrement: true,
         allowNull: false,
     },
-    nome: {
+    name: {
         type: Sequelize.STRING,
         allowNull: false,
     },
-    email: {
+    rating: {
         type: Sequelize.STRING,
         allowNull: false,
         unique: true,
     },
+    episode: {
+        type: Sequelize.INTEGER,
+        allowNull: false,
+    },
+    categorie: {
+        type: Sequelize.ARRAY(Sequelize.STRING),
+        allowNull: false,
+    },
+    studio: {
+        type: Sequelize.STRING,
+        allowNull: false,
+    },
+    img: {
+        type: Sequelize.STRING,
+        allowNull: false,
+    }
+
 })
